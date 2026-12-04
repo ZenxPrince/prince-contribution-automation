@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-01 07:58 UTC",
-  "repository": "ZenxPrince/phoenix-github-infra",
-  "maintenance": [
-    "health",
-    "docs",
-    "test",
-    "deps",
-    "stats",
-    "security"
-  ]
+  "generated_at": "2026-12-04 09:20 UTC",
+  "commits_last_30_days": 81,
+  "tracked_files": 41,
+  "file_extensions": {
+    ".json": 18,
+    ".py": 10,
+    ".md": 5,
+    ".yml": 4,
+    ".png": 2,
+    "[no extension]": 2
+  }
 }
