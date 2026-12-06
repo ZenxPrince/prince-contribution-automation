@@ -1,0 +1,27 @@
+{
+  "required_files": {
+    "status": "warn",
+    "missing": [
+      "README.md"
+    ]
+  },
+  "git_integrity": {
+    "status": "warn",
+    "output": "error: unknown option `quiet'\nusage: git fsck [--tags] [--root] [--unreachable] [--cache] [--no-reflogs]\n                [--[no-]full] [--strict] [--verbose] [--lost-found]\n                [--[no-]dangling] [--[no-]progress] [--connectivity-only]\n                [--[no-]name-objects] [--[no-]references] [<object>...]\n\n    -v, --[no-]verbose    be verbose\n    --[no-]unreachable    show unreachable objects\n    --[no-]dangling       show dangling objects\n    --[no-]tags           report tags\n    --"
+  },
+  "commit_cadence": {
+    "commits_last_7d": 12,
+    "recent": [
+      "0d71e141f16dae4d54cfec0c217d1cf5d80a0aa4 2026-12-05 23:31:17 +0000 chore: automated engineering maintenance",
+      "d7467b54c7c1e32e752c8e2d76a64677eb9a1324 2026-12-05 14:46:44 +0000 chore: automated engineering maintenance",
+      "b5e253da923fb3cdb5f62a98aede3dd2896a20a6 2026-12-05 04:51:30 +0000 chore: automated engineering maintenance",
+      "0cdb7a0ae9f92887a7ba37f9c16251fb84b03a58 2026-12-04 19:57:31 +0000 chore: automated engineering maintenance",
+      "dd50ee01f7464c767aeaee1a72f97fbcba0b4ffc 2026-12-04 09:20:04 +0000 chore: automated engineering maintenance"
+    ]
+  },
+  "large_files": [],
+  "recent_failures": {
+    "status": "ok",
+    "recent_failures": []
+  }
+}
