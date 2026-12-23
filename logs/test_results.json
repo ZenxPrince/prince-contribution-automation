@@ -11,7 +11,7 @@
   },
   "json_validation": {
     "status": "ok",
-    "files_checked": 22,
+    "files_checked": 24,
     "failures": []
   },
   "ruff": {
